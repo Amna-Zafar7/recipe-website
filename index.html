@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Recipe Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader">
+  <div class="spinner"></div>
+  <p>Loading recipes...</p>
+</div>
+
+<h1>🍽️ Recipe Website</h1>
+<div class="filter-bar">
+  <button class="filter-btn active" data-type="all">All</button>
+  <button class="filter-btn" data-type="Vegetarian">Vegetarian</button>
+  <button class="filter-btn" data-type="Chicken">Chicken</button>
+  <button class="filter-btn" data-type="Dessert">Dessert</button>
+</div>
+<div class="search-box">
+  <input type="text" id="searchInput" placeholder="Search recipe...">
+</div>
+
+
+<div id="meal-container" class="meal-container"></div>
+
+
+<div id="popup" class="popup">
+  <div class="popup-box">
+    <span id="close">&times;</span>
+    <h2 id="meal-name"></h2>
+    <ul id="ingredient-list"></ul>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
